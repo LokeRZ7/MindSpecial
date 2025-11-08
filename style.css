@@ -1,0 +1,105 @@
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  background: linear-gradient(135deg, #0b0e2a, #1a0733);
+  color: #ffffff;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* إخفاء */
+.hidden { display: none !important; }
+
+/* الشعار */
+#logo {
+  width: 160px;
+  height: auto;
+  animation: glow 3s infinite alternate;
+  margin-bottom: 10px;
+}
+@keyframes glow {
+  from { filter: drop-shadow(0 0 10px #5f72ff); }
+  to { filter: drop-shadow(0 0 25px #8e2de2); }
+}
+
+/* اسم الموقع */
+#siteName {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #c7c7ff;
+  text-shadow: 0 0 15px rgba(100, 100, 255, 0.5);
+  margin-bottom: 40px;
+}
+
+.section { text-align: center; }
+
+button {
+  background: linear-gradient(90deg, #4f5bd5, #6a11cb);
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 20px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 15px rgba(106, 17, 203, 0.3);
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+button:hover {
+  background: linear-gradient(90deg, #5f72ff, #8e2de2);
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(142, 45, 226, 0.5);
+}
+
+.code-display {
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 18px;
+  box-shadow: 0 0 30px rgba(80, 80, 255, 0.15);
+  padding: 25px;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+input {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #fff;
+  font-size: 1.1rem;
+  border-radius: 15px;
+  padding: 10px 15px;
+  margin-bottom: 15px;
+  text-align: center;
+  width: 250px;
+}
+input:focus {
+  outline: none;
+  box-shadow: 0 0 10px #8e2de2;
+}
+
+.result-message {
+  font-size: 1.2rem;
+  margin: 10px 0;
+}
+.correct { color: #00ff99; }
+.wrong { color: #ff5577; }
+
+.game-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.countdown {
+  font-size: 1.5rem;
+  color: #a2a2ff;
+  margin-bottom: 15px;
+}
